@@ -1,0 +1,45 @@
+name: Bug
+description: Something does not work as it should
+type: Bug
+projects: ["metec-innovations/1"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What goes wrong, and what did you expect? Drag screenshots or a video in here.
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: Machine and software version
+      description: Serial number and version or commit. Write "unknown" if you don't know.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: When does it happen?
+      description: Steps to repeat it, or always / sometimes / once.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - Machine stands still or cannot be used
+        - Machine runs, but with problems
+        - Minor or cosmetic
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: This can cause unexpected movement or affect safety. Also call a colleague directly.
+  - type: textarea
+    id: cause
+    attributes:
+      label: Possible cause or fix
+      description: Only if you have an idea. Say whether it has been checked.

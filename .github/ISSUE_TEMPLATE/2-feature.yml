@@ -1,0 +1,26 @@
+name: Feature
+description: Something new, or an improvement
+type: Feature
+projects: ["metec-innovations/1"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do we want, and why?
+      description: Describe the result, not the solution. Who asked for it?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      value: |
+        - [ ] 
+        - [ ] Tested on machine (if needed)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Ideas, screenshots or links to the documentation.
